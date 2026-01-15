@@ -1,0 +1,70 @@
+{
+  "vat2007-01": {
+    "inCollection": true,
+    "types": [
+      "MNH"
+    ]
+  },
+  "vat2007-02": {
+    "inCollection": true,
+    "types": [
+      "CTO",
+      "Used"
+    ]
+  },
+  "vat2007-03": {
+    "inCollection": false,
+    "types": []
+  },
+  "vat2007-04": {
+    "inCollection": true,
+    "types": [
+      "MNH",
+      "CTO"
+    ]
+  },
+  "vat2007-05": {
+    "inCollection": true,
+    "types": [
+      "MNH"
+    ]
+  },
+  "vat2007-06": {
+    "inCollection": false,
+    "types": []
+  },
+  "vat2007-07": {
+    "inCollection": true,
+    "types": [
+      "Used"
+    ]
+  },
+  "vat2007-08": {
+    "inCollection": true,
+    "types": [
+      "MNH",
+      "CTO"
+    ]
+  },
+  "vat2007-09": {
+    "inCollection": false,
+    "types": []
+  },
+  "vat2007-10": {
+    "inCollection": true,
+    "types": [
+      "CTO",
+      "Used"
+    ]
+  },
+  "vat2007-11": {
+    "inCollection": true,
+    "types": [
+      "Used"
+    ]
+  },
+  "vat2007-12": {
+    "inCollection": false,
+    "types": []
+  }
+}
